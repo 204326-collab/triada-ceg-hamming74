@@ -3,7 +3,7 @@ project:
   title:        "Hamming(7,4) encoder/decoder (IEEE)"      # Project title
   author:       "Esaú Quispe Checca"      # Your name
   discord:      "esauqch_62547"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Encodes a 4-bit word into a 7-bit Hamming(7,4) codeword, injects a single-bit error, then detects and corrects it"      # One line description of what your project does
+  description:  "Encodes a 4-bit word into a 7-bit Hamming(7,4) codeword, injects a single-bit error, then detects and corrects it — Equipo Triada CEG"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     100000       # Clock frequency in Hz (or 0 if not applicable)
 
